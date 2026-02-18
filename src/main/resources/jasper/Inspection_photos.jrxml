@@ -1,0 +1,94 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="Blank_A4" language="java" columnCount="1" pageWidth="595" pageHeight="750" orientation="Landscape" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="399bde48-0275-4a8f-8c1e-a6e45e9084df">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="img_1" class="java.io.InputStream"/>
+	<parameter name="img_2" class="java.io.InputStream"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="inspection_img1" class="java.lang.String"/>
+	<field name="inspection_img2" class="java.lang.String"/>
+	<field name="inspection_footer1" class="java.lang.String"/>
+	<field name="inspection_footer2" class="java.lang.String"/>
+	<title height="46" splitType="Stretch">
+		<element kind="staticText" uuid="5cc1c090-47fd-4c5b-bac0-40d82d9c2a31" x="20" y="10" width="200" height="30" fontSize="14.0" bold="true">
+			<text><![CDATA[3. Inspection Photos :]]></text>
+		</element>
+	</title>
+	<pageFooter height="40" splitType="Stretch"/>
+	<summary height="614" splitType="Stretch">
+		<element kind="frame" uuid="f82f769b-2ace-4ecc-93f3-7bfd124ea951" x="25" y="310" width="500" height="300">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<element kind="staticText" uuid="437b0ced-5c9b-42c3-a352-007bdf8acc4c" mode="Transparent" x="0" y="240" width="220" height="50" backcolor="#BED3F7">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#B6C7DB"/>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="91159f8d-d93e-4d4c-bbf3-0d61f40aefcc" mode="Transparent" x="260" y="240" width="220" height="50" backcolor="#BED3F7">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#B6C7DB"/>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+				</box>
+			</element>
+			<element kind="image" uuid="d40816df-7fa0-460a-ae0b-e70d323771e2" x="0" y="0" width="218" height="230">
+				<expression><![CDATA["jasper/docs.png"]]></expression>
+			</element>
+			<element kind="image" uuid="b64c0ea4-32fc-444b-ae6b-267d8f05731d" x="260" y="0" width="218" height="230">
+				<expression><![CDATA["jasper/docs.png"]]></expression>
+			</element>
+		</element>
+		<element kind="frame" uuid="8be2c760-b4cc-4ade-94ad-1ab691e75692" x="27" y="0" width="500" height="300">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<element kind="staticText" uuid="3a5173f1-679b-4ab4-b690-6cb3572eb6ef" mode="Opaque" x="0" y="240" width="220" height="50" backcolor="#FFFFFF">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#B6C7DB"/>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="eda212a2-eb07-4296-b88d-640beaa8cab5" mode="Transparent" x="260" y="240" width="220" height="50" backcolor="#FFD4C2">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<pen lineColor="#B6C7DB"/>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#B6C7DB"/>
+				</box>
+			</element>
+			<element kind="image" uuid="75a9e4aa-b393-45b8-958d-5b8a3c530381" x="0" y="0" width="218" height="230">
+				<expression><![CDATA["jasper/docs.png"]]></expression>
+			</element>
+			<element kind="image" uuid="7c098042-a93d-4965-b70f-8dfe0a55f96a" x="261" y="0" width="218" height="230">
+				<expression><![CDATA["jasper/docs.png"]]></expression>
+			</element>
+		</element>
+	</summary>
+</jasperReport>

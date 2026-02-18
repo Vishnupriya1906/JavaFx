@@ -1,0 +1,56 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="Blank_A4" language="java" columnCount="1" pageWidth="595" pageHeight="750" orientation="Landscape" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="399bde48-0275-4a8f-8c1e-a6e45e9084df">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background height="710" splitType="Stretch">
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</background>
+	<title height="69" splitType="Stretch">
+		<element kind="frame" uuid="535da49b-fb18-4727-8e3a-cef823c6f883" x="0" y="15" width="544" height="30">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<element kind="staticText" uuid="5cc1c090-47fd-4c5b-bac0-40d82d9c2a31" x="2" y="-1" width="160" height="30" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+				<text><![CDATA[2.Critical observation: ]]></text>
+			</element>
+			<element kind="staticText" uuid="199de1bc-0cc1-451b-8061-231c1df2fc6b" mode="Opaque" x="167" y="8" width="22" height="14" backcolor="#67179C">
+				<text><![CDATA[]]></text>
+			</element>
+			<element kind="staticText" uuid="80dc2243-4c44-4add-9eb2-bf67c76cd22f" x="194" y="8" width="46" height="14">
+				<text><![CDATA[TDA ORC     ]]></text>
+			</element>
+			<element kind="staticText" uuid="cdea4c75-343d-4070-8733-2abd0f0c6969" mode="Opaque" x="250" y="7" width="22" height="14" backcolor="#BAA122">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="c045f6ed-77d9-4b1f-a78b-01c395882a63" x="280" y="8" width="60" height="14">
+				<text><![CDATA[SEL ORC]]></text>
+			</element>
+			<element kind="staticText" uuid="67eca05c-86c9-470b-aa12-1b9b5ad73465" mode="Opaque" x="348" y="8" width="22" height="14" backcolor="#F06622">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="6ef82c1a-1be5-4b3c-b66a-a55a22b8d357" x="377" y="8" width="60" height="14">
+				<text><![CDATA[FIELD ORC]]></text>
+			</element>
+			<element kind="staticText" uuid="c20d628f-686e-4f18-8aae-e08efac895bf" mode="Opaque" x="445" y="8" width="22" height="14" backcolor="#0B7DA3">
+				<text><![CDATA[]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="2c2d0c37-7e07-439c-aeef-1ee1fa50e887" x="474" y="8" width="60" height="14">
+				<text><![CDATA[TRACK ORC]]></text>
+			</element>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch"/>
+	<columnHeader height="61" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="26" splitType="Stretch"/>
+</jasperReport>

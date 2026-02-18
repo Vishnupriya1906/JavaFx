@@ -1,0 +1,278 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="main" language="java" columnCount="1" pageWidth="595" pageHeight="842" orientation="Landscape" whenNoDataType="AllSectionsNoDetail" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="0" uuid="656de0e8-98ff-4dc7-8609-7d83b68818ce" summaryNewPage="true">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="SAMPLE_DS" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="INSPECTION_DS" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="logo_img" class="java.io.InputStream"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="test_parts" class="java.lang.String"/>
+	<field name="target_hours" class="java.lang.String"/>
+	<field name="actual_hours" class="java.lang.String"/>
+	<group name="Group1"/>
+	<background height="790" splitType="Stretch">
+		<element kind="frame" uuid="b871f4fa-5e4e-4d61-aa22-dcfaea7d9cf1" stretchType="ContainerHeight" x="0" y="20" width="550" height="770">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<box>
+				<pen lineStyle="Double"/>
+				<topPen lineWidth="1.0" lineStyle="Double" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Double" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Double" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Double" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="81e6ad74-6c0b-47fc-b3c6-afe4f0a519e6" x="198" y="5" width="173" height="15" forecolor="#545454" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CONFIDENTIAL]]></text>
+			<box>
+				<pen lineColor="#545454"/>
+				<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</background>
+	<title height="491" splitType="Stretch">
+		<element kind="staticText" uuid="73cf5346-8743-4b48-90c1-5d134f47e4fb" x="90" y="130" width="406" height="39" fontSize="25.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[PROTO - DEVELOPMENT SHOP]]></text>
+		</element>
+		<element kind="staticText" uuid="f68ec520-e14d-4ea8-80a0-b4366193ecaf" x="450" y="34" width="100" height="30">
+			<text><![CDATA[PBS - 02
+Rev.No. - 04]]></text>
+		</element>
+		<element kind="staticText" uuid="dea826d9-b254-4fde-8833-137591165dbb" x="130" y="188" width="309" height="20" backcolor="#1A0B0B" fontSize="14.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[TEAR DOWN INSPECTION REPORT]]></text>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="line" uuid="33010dbc-524a-4389-bc47-c00b38610d17" mode="Opaque" x="100" y="170" width="380" height="1">
+			<pen lineWidth="1.3"/>
+		</element>
+		<element kind="frame" uuid="943f2547-75bd-4f73-b00c-12561676c171" x="20" y="220" width="510" height="180">
+			<element kind="staticText" uuid="1c1d6bc6-7fde-4e60-ba7a-e7e1aefc1168" x="2" y="121" width="100" height="30" fontSize="14.0" bold="true" vTextAlign="Middle">
+				<text><![CDATA[  Aim of Job:]]></text>
+			</element>
+			<element kind="staticText" uuid="3a7b063f-712a-475d-9d92-7315706ab219" x="0" y="0" width="260" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Job Order No:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="791eb688-5b3a-4f68-9fbc-fecd8756f8cb" x="0" y="30" width="260" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Group:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="d1240c74-fd76-4bb0-b9f4-2653bdfa7232" x="0" y="60" width="260" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Project:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="2f0490fc-f1fe-45ad-8504-f0968279057b" x="0" y="90" width="260" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Engineer:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="adc0803c-8ac7-4c98-88bf-314a06cc92c2" x="260" y="90" width="250" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Sr. No:- ]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="1886b1bd-f829-4a7b-a1b6-614a57ef0992" x="260" y="60" width="250" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Aggregate:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="c7a4c2c8-1098-4846-95db-79658d91d908" x="260" y="30" width="250" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  Date:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="staticText" uuid="ebe199af-05fc-4578-85a3-ff9e69fe094b" x="260" y="0" width="250" height="30" fontSize="14.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+				<text><![CDATA[  DVP No:]]></text>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="44b4f8f9-5faf-4ba3-a683-397d5ba5a206" x="20" y="410" width="160" height="19" fontSize="14.0" bold="true">
+			<text><![CDATA[1.Test History: -]]></text>
+		</element>
+		<element kind="image" uuid="437d456c-d8d5-4a34-9f3a-874b1bc3a4d4" x="4" y="30" width="405" height="70">
+			<expression><![CDATA["jasper/mahindra.png"]]></expression>
+		</element>
+		<element kind="staticText" uuid="69c8998d-e03b-419b-b04f-5bce72bcf231" x="8" y="100" width="153" height="21" fontSize="12.0">
+			<text><![CDATA[ Farm Equipment Sector]]></text>
+		</element>
+	</title>
+	<columnHeader height="50" splitType="Stretch">
+		<element kind="staticText" uuid="ce7be7b5-cc48-4626-bed0-da8fbedf72c2" mode="Opaque" x="21" y="0" width="164" height="50" backcolor="rgba(112, 150, 212, 0.33333334)" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Test Parts]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="edb8aacc-f846-4933-b732-a754ea57330b"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="f438d752-8eed-47c1-9e67-aa668f1b2ff2" mode="Opaque" x="185" y="0" width="185" height="50" backcolor="rgba(112, 150, 212, 0.33333334)" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Target Hours / Cycles]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="84b1e159-c9c0-44f8-a051-f7e6c47b75bc"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="8aefbea0-eebb-4ed9-a429-bf1b9318378c" mode="Opaque" x="370" y="0" width="160" height="50" backcolor="rgba(112, 150, 212, 0.33333334)" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Actual completed Hours/Cycles]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c8f6e84a-24a6-4ab0-ad92-9cc3529d0ffd"/>
+			<box>
+				<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+			</box>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="72" splitType="Stretch">
+			<element kind="textField" uuid="b3b2b1c0-e751-48d6-926c-d0d6d576a36e" x="21" y="0" width="164" height="72" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{test_parts}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="edb8aacc-f846-4933-b732-a754ea57330b"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="70541029-476a-4dda-9ec8-9489c0c663e7" x="185" y="0" width="185" height="72" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{target_hours}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="84b1e159-c9c0-44f8-a051-f7e6c47b75bc"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="8efb7007-b16d-490e-98a4-e8802b24cf14" x="370" y="0" width="160" height="72" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{actual_hours}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c8f6e84a-24a6-4ab0-ad92-9cc3529d0ffd"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<box>
+					<topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+			</element>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</band>
+	</detail>
+	<summary height="141" splitType="Stretch">
+		<element kind="subreport" uuid="da1133a8-2581-49f0-8525-26253f9ae95b" x="0" y="0" width="28" height="20">
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource() ]]></dataSourceExpression>
+			<expression><![CDATA["jasper/Blank_A4.jasper"]]></expression>
+		</element>
+		<element kind="break" uuid="4af95ecd-9aaf-4f8f-9997-ecc3c75fa48b" x="0" y="25" width="554" height="1"/>
+		<element kind="break" uuid="3bb56309-3c29-430e-9f4f-022706dab672" x="0" y="55" width="552" height="1"/>
+		<element kind="break" uuid="a1779a8b-b15a-4df1-8967-8d811e1e0e37" x="0" y="85" width="563" height="1"/>
+		<element kind="break" uuid="7ffb43ad-acd2-4b3a-bcd2-a10e0b23a1c6" x="0" y="110" width="552" height="1"/>
+		<element kind="subreport" uuid="f76190ad-b522-4e52-9382-e3b4fb816c28" x="-14" y="90" width="19" height="20">
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource() ]]></dataSourceExpression>
+			<expression><![CDATA["jasper/Inspection_photos.jasper"]]></expression>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<parameter name="SAMPLE_DS">
+				<expression><![CDATA[$P{SAMPLE_DS}]]></expression>
+			</parameter>
+			<parameter name="INSPECTION_DS">
+				<expression><![CDATA[$P{INSPECTION_DS}]]></expression>
+			</parameter>
+			<parameter name="Logo_Img">
+				<expression><![CDATA[$P{logo_img}]]></expression>
+			</parameter>
+		</element>
+		<element kind="subreport" uuid="0a10bf55-e3d7-4646-963a-ef41b4e87337" x="-16" y="60" width="23" height="22">
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource() ]]></dataSourceExpression>
+			<expression><![CDATA["jasper/Page3.jasper"]]></expression>
+			<parameter name="logo_img">
+				<expression><![CDATA[$P{logo_img}]]></expression>
+			</parameter>
+		</element>
+		<element kind="subreport" uuid="e13840cb-fd94-4e31-a3a1-b835b19596da" x="3" y="30" width="22" height="23">
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource() ]]></dataSourceExpression>
+			<expression><![CDATA["jasper/Blank_A4.jasper"]]></expression>
+			<parameter name="logo_img">
+				<expression><![CDATA[$P{logo_img}]]></expression>
+			</parameter>
+		</element>
+		<element kind="subreport" uuid="06b42fb8-7151-45a6-9e9c-1ee10ff5bc59" x="-15" y="114" width="26" height="20">
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource() ]]></dataSourceExpression>
+			<expression><![CDATA["jasper/Page4.jasper"]]></expression>
+		</element>
+	</summary>
+</jasperReport>
